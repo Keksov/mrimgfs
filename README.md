@@ -65,6 +65,8 @@ GOOS=linux  GOARCH=amd64 CGO_ENABLED=0 go build -o mrimgfs-linux-amd64 .
 
 ## File format
 
+![Layout of a legacy .mrimg file: data blocks, metadata with per-partition block tables, footer, and how an incremental points into older files](docs/format.svg)
+
 Reverse-engineered from Reflect 5.3 images; field names are guesses. All integers are little-endian.
 
 **Data blocks.** The file starts with the stored blocks of all partitions, back to back. Each holds 64 KiB of a partition:
