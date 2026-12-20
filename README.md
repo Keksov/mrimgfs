@@ -12,7 +12,7 @@ Tested on images made by Macrium Reflect 5.3 (Windows 7): full images and their 
 
 Not supported, or not tested:
 
-- Reflect X `.mrimgx` files: a different format.
+- Reflect X `.mrimgx` and `.mrbakx` files: a different format. Macrium documents it in [macrium/mrimgx_file_layout](https://github.com/macrium/mrimgx_file_layout), together with Windows code that reads such files and restores them to a VHDX.
 - Password-protected or AES-encrypted images: not supported.
 - Reflect 6/7/8 images: untested. They may or may not use the same layout.
 - Images split into several files by size: untested.
