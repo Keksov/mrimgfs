@@ -1,0 +1,4 @@
+build/
+/mrimgfs
+/mrimgfs-*
+*.raw
